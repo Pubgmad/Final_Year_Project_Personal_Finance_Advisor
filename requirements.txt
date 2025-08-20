@@ -1,0 +1,25 @@
+# FastAPI and Web Framework
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+
+# Database and ORM
+sqlalchemy==2.0.36
+alembic==1.14.0
+
+# Data Validation and Serialization
+pydantic==2.10.3
+python-multipart==0.0.12
+
+# Authentication and Security
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+cryptography==44.0.0
+
+# Data Science and ML
+pandas==2.2.3
+scikit-learn==1.5.2
+numpy==2.2.0
+shap==0.46.0
+
+# Utilities
+python-dateutil==2.9.0.post0
